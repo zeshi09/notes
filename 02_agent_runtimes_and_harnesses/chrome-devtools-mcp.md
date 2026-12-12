@@ -3,8 +3,8 @@ title: "Chrome DevTools MCP: Официальный MCP-сервер, CLI и с�
 repo: "https://github.com/ChromeDevTools/chrome-devtools-mcp"
 category: "02_agent_runtimes_and_harnesses"
 tags: [chrome-devtools-mcp, google-chrome, mcp, browser-automation, devtools, puppeteer, performance, memory-leak, cli, agent-skills, webmcp]
-stars: "56.1k+"
-date: 2026-11-14
+stars: "62.8k+"
+date: 2026-12-11
 ---
 
 # 🛠️ Chrome DevTools MCP: Полный доступ к Chrome DevTools для coding-агентов
@@ -13,7 +13,7 @@ date: 2026-11-14
 > **Официальная документация:** [https://developer.chrome.com/docs/devtools/agents](https://developer.chrome.com/docs/devtools/agents)  
 > **Организация:** ChromeDevTools (Google)  
 > **Категория:** `02_agent_runtimes_and_harnesses`  
-> **Звёзды GitHub:** 56,089+ ★ (+673 ★ за сутки, Trendshift #5, GitHub Trending #4 2026-11-14)  
+> **Звёзды GitHub:** 62,760+ ★ (+610 ★ за сутки, Trendshift #19 9 декабря 2026)  
 > **Стек:** TypeScript, Node.js LTS, Puppeteer, Chrome DevTools Frontend, MCP SDK, GN + Ninja  
 > **Лицензия:** Apache-2.0 (`v1.13.0`)
 
